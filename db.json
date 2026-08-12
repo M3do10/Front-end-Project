@@ -1,0 +1,714 @@
+[
+  {
+    "id": 1,
+    "name": "Red Dead Redemption 2",
+    "category": "Adventure",
+    "price": 59.99,
+    "stock": 24,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+    "tags": [
+      "Open World",
+      "Western",
+      "Story Rich",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Lies of P",
+    "category": "Adventure",
+    "price": 69.99,
+    "stock": 18,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1764565054",
+    "tags": [
+      "Souls-like",
+      "Dark Fantasy",
+      "Action",
+      "Difficult"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "God of War Ragnar\u00f6k",
+    "category": "Adventure",
+    "price": 69.99,
+    "stock": 31,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+    "tags": [
+      "Mythology",
+      "Action",
+      "Story Rich",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Assassin's Creed II",
+    "category": "Adventure",
+    "price": 21.99,
+    "stock": 15,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/33230/header.jpg?t=1682004272",
+    "tags": [
+      "Action",
+      "Open World",
+      "Assassins"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Black Myth: Wukong",
+    "category": "Adventure",
+    "price": 19.99,
+    "stock": 15,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+    "tags": [
+      "Chinese Mythology",
+      "Action RPG",
+      "Souls-like"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "The Last of Us Part II",
+    "category": "Adventure",
+    "price": 39.99,
+    "stock": 27,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg?t=1750959180",
+    "tags": [
+      "Post-Apocalyptic",
+      "Story Rich",
+      "Stealth",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Hogwarts Legacy",
+    "category": "Adventure",
+    "price": 59.99,
+    "stock": 22,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/a3cdc6f40d97df8ac993679c2dd1edeb5222421e/header.jpg?t=1778797474",
+    "tags": [
+      "Fantasy",
+      "Open World",
+      "Magic",
+      "RPG"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Assassin's Creed Valhalla",
+    "category": "Adventure",
+    "price": 39.99,
+    "stock": 19,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1754572990",
+    "tags": [
+      "Open World",
+      "Historical",
+      "Action RPG",
+      "Vikings"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Ghost of Tsushima",
+    "category": "Adventure",
+    "price": 59.99,
+    "stock": 34,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+    "tags": [
+      "Open World",
+      "Samurai",
+      "Action",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Spider-Man 2",
+    "category": "Adventure",
+    "price": 69.99,
+    "stock": 16,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
+    "tags": [
+      "Superhero",
+      "Open World",
+      "Action",
+      "Story Rich"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Rise of the Tomb Raider",
+    "category": "Adventure",
+    "price": 19.99,
+    "stock": 29,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391220/header.jpg?t=1766187095",
+    "tags": [
+      "Adventure",
+      "Puzzle",
+      "Action",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Minecraft Dungeons",
+    "category": "Adventure",
+    "price": 29.99,
+    "stock": 40,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg?t=1717003107",
+    "tags": [
+      "Dungeon Crawler",
+      "Co-op",
+      "Family Friendly",
+      "Action"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Grand Theft Auto V Enhanced",
+    "category": "Adventure",
+    "price": 29.99,
+    "stock": 35,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+    "tags": [
+      "Open World",
+      "Crime",
+      "Multiplayer",
+      "Action"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Horizon Forbidden West",
+    "category": "Adventure",
+    "price": 59.99,
+    "stock": 21,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420110/header.jpg?t=1776465869",
+    "tags": [
+      "Open World",
+      "Sci-Fi",
+      "Action RPG",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "The Witcher 3: Wild Hunt",
+    "category": "Adventure",
+    "price": 39.99,
+    "stock": 26,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/ad9240e088f953a84aee814034c50a6a92bf4516/header.jpg?t=1768303991",
+    "tags": [
+      "Fantasy",
+      "Open World",
+      "RPG",
+      "Story Rich"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Star Wars Jedi: Survivor",
+    "category": "Adventure",
+    "price": 69.99,
+    "stock": 17,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1774580/header.jpg?t=1777391797",
+    "tags": [
+      "Sci-Fi",
+      "Action Adventure",
+      "Singleplayer",
+      "Star Wars"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Civilization VI",
+    "category": "Strategy",
+    "price": 59.99,
+    "stock": 23,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1784651829",
+    "tags": [
+      "4X",
+      "Turn-Based",
+      "Historical",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Age of Empires IV",
+    "category": "Strategy",
+    "price": 39.99,
+    "stock": 20,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg?t=1780854334",
+    "tags": [
+      "RTS",
+      "Historical",
+      "Multiplayer",
+      "Base Building"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Palworld",
+    "category": "Strategy",
+    "price": 29.99,
+    "stock": 14,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/6912f19c43a95ff5fe514eedd35e68bf12335459/header.jpg?t=1784714419",
+    "tags": [
+      "Survival",
+      "Creature Collector",
+      "Open World",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "XCOM 2",
+    "category": "Strategy",
+    "price": 49.99,
+    "stock": 28,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1772813016",
+    "tags": [
+      "Turn-Based",
+      "Tactics",
+      "Sci-Fi",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Total War: Warhammer III",
+    "category": "Strategy",
+    "price": 59.99,
+    "stock": 19,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1784197039",
+    "tags": [
+      "Fantasy",
+      "RTS",
+      "Warhammer",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Company of Heroes 3",
+    "category": "Strategy",
+    "price": 49.99,
+    "stock": 16,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677280/header.jpg?t=1783012156",
+    "tags": [
+      "WWII",
+      "RTS",
+      "Tactics",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Crusader Kings III",
+    "category": "Strategy",
+    "price": 49.99,
+    "stock": 25,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1785862913",
+    "tags": [
+      "Medieval",
+      "Grand Strategy",
+      "Historical",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Europa Universalis IV",
+    "category": "Strategy",
+    "price": 39.99,
+    "stock": 13,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1778249292",
+    "tags": [
+      "Grand Strategy",
+      "Historical",
+      "Nation Building",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Tom Clancy's Ghost Recon\u00ae Wildlands",
+    "category": "Strategy",
+    "price": 29.99,
+    "stock": 30,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/460930/36ca0e082902bb8b6f4f0f3ae20de41b1a3c54c6/header.jpg?t=1786116240",
+    "tags": [
+      "Tactical Shooter",
+      "Open World",
+      "Co-op",
+      "Military"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Command & Conquer: Red Alert 2",
+    "category": "Strategy",
+    "price": 19.99,
+    "stock": 18,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2229850/header.jpg?t=1779987211",
+    "tags": [
+      "RTS",
+      "Classic",
+      "Multiplayer",
+      "Cold War"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Balatro",
+    "category": "Strategy",
+    "price": 59.99,
+    "stock": 22,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/7a85430784e4d613cdb0547414d8cf16ffa45747/header.jpg?t=1786037325",
+    "tags": [
+      "Roguelike",
+      "Card Game",
+      "Deck Building",
+      "Indie"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Into the Breach",
+    "category": "Strategy",
+    "price": 14.99,
+    "stock": 32,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/590380/header.jpg?t=1755610784",
+    "tags": [
+      "Turn-Based",
+      "Tactics",
+      "Roguelike",
+      "Indie"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Cities: Skylines",
+    "category": "Strategy",
+    "price": 29.99,
+    "stock": 27,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/255710/header.jpg?t=1782396165",
+    "tags": [
+      "City Builder",
+      "Simulation",
+      "Sandbox",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Frostpunk",
+    "category": "Strategy",
+    "price": 29.99,
+    "stock": 15,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/abcd2bf3c275092d637d7dd98e0061dbdd2fd2da/header.jpg?t=1784897899",
+    "tags": [
+      "Survival",
+      "City Builder",
+      "Strategy",
+      "Story Rich"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Company of Heroes 2",
+    "category": "Strategy",
+    "price": 19.99,
+    "stock": 24,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/231430/header.jpg?t=1750947634",
+    "tags": [
+      "WWII",
+      "RTS",
+      "Tactics",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Forza Horizon 5",
+    "category": "Racing",
+    "price": 59.99,
+    "stock": 36,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1746471508",
+    "tags": [
+      "Open World",
+      "Racing",
+      "Arcade",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "The Crew 2",
+    "category": "Racing",
+    "price": 69.99,
+    "stock": 28,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/646910/header.jpg?t=1777993746",
+    "tags": [
+      "Open World",
+      "Racing",
+      "Multiplayer",
+      "Arcade"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Need for Speed Unbound",
+    "category": "Racing",
+    "price": 39.99,
+    "stock": 21,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1846380/eacea0635efb7af9054f6b299060fee32404ace7/header.jpg?t=1777394467",
+    "tags": [
+      "Street Racing",
+      "Open World",
+      "Arcade",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Sonic Racing: CrossWorlds",
+    "category": "Racing",
+    "price": 59.99,
+    "stock": 33,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2486820/header.jpg?t=1786100500",
+    "tags": [
+      "Arcade Racing",
+      "Family Friendly",
+      "Multiplayer",
+      "Colorful"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "F1 24",
+    "category": "Racing",
+    "price": 69.99,
+    "stock": 17,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2488620/header.jpg?t=1779987560",
+    "tags": [
+      "Simulation",
+      "Sports",
+      "Racing",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Dirt Rally 2.0",
+    "category": "Racing",
+    "price": 29.99,
+    "stock": 20,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690790/header.jpg?t=1777396417",
+    "tags": [
+      "Rally",
+      "Simulation",
+      "Racing",
+      "Singleplayer"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Assetto Corsa Competizione",
+    "category": "Racing",
+    "price": 39.99,
+    "stock": 14,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/805550/header.jpg?t=1766404577",
+    "tags": [
+      "Simulation",
+      "Racing",
+      "GT Racing",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "The Crew Motorfest",
+    "category": "Racing",
+    "price": 59.99,
+    "stock": 26,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2698940/715d1f1e53a55a46ca00e689a1b7651c17fa592f/header.jpg?t=1783516305",
+    "tags": [
+      "Open World",
+      "Racing",
+      "Arcade",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Wreckfest",
+    "category": "Racing",
+    "price": 29.99,
+    "stock": 23,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/228380/header.jpg?t=1742490584",
+    "tags": [
+      "Demolition Derby",
+      "Arcade Racing",
+      "Multiplayer",
+      "Chaotic"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Trackmania",
+    "category": "Racing",
+    "price": 39.99,
+    "stock": 31,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2225070/7f7b095f71d8e3b54612927c0bb4b9f0713eac21/header.jpg?t=1778599926",
+    "tags": [
+      "Arcade Racing",
+      "Multiplayer",
+      "Time Trial",
+      "Fast-Paced"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Burnout Paradise Remastered",
+    "category": "Racing",
+    "price": 19.99,
+    "stock": 18,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238080/header.jpg?t=1779987578",
+    "tags": [
+      "Arcade Racing",
+      "Open World",
+      "Multiplayer",
+      "Classic"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Need for Speed Heat",
+    "category": "Racing",
+    "price": 39.99,
+    "stock": 29,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222680/header.jpg?t=1777414224",
+    "tags": [
+      "Street Racing",
+      "Open World",
+      "Arcade",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Forza Motorsport",
+    "category": "Racing",
+    "price": 69.99,
+    "stock": 16,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2440510/header.jpg?t=1747073895",
+    "tags": [
+      "Simulation",
+      "Racing",
+      "Multiplayer",
+      "Sports"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "F1 23",
+    "category": "Racing",
+    "price": 59.99,
+    "stock": 22,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2108330/header.jpg?t=1743526253",
+    "tags": [
+      "Simulation",
+      "Sports",
+      "Racing",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Hot Wheels Unleashed 2",
+    "category": "Racing",
+    "price": 49.99,
+    "stock": 27,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2051120/header.jpg?t=1785493588",
+    "tags": [
+      "Arcade Racing",
+      "Toy Cars",
+      "Family Friendly",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "The Crew",
+    "category": "Racing",
+    "price": 39.99,
+    "stock": 19,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241560/header.jpg?t=1702566109",
+    "tags": [
+      "Open World",
+      "Racing",
+      "Multiplayer",
+      "Arcade"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Dirt 5",
+    "category": "Racing",
+    "price": 29.99,
+    "stock": 25,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1038250/header.jpg?t=1777484267",
+    "tags": [
+      "Rally",
+      "Arcade Racing",
+      "Multiplayer",
+      "Off-Road"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Riders Republic",
+    "category": "Racing",
+    "price": 39.99,
+    "stock": 30,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/c384df0cbfeba26c167fab3d30961f3850b17b3d/header.jpg?t=1782492474",
+    "tags": [
+      "Open World",
+      "Extreme Sports",
+      "Multiplayer",
+      "Arcade"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Project CARS 3",
+    "category": "Racing",
+    "price": 29.99,
+    "stock": 12,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/958400/header.jpg?t=1756079735",
+    "tags": [
+      "Arcade Racing",
+      "Casual",
+      "Singleplayer",
+      "Multiplayer"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Need for Speed Payback",
+    "category": "Racing",
+    "price": 19.99,
+    "stock": 20,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262580/header.jpg?t=1777543107",
+    "tags": [
+      "Street Racing",
+      "Open World",
+      "Arcade",
+      "Singleplayer"
+    ]
+  }
+]
